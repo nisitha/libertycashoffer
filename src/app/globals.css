@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-body: var(--font-poppins), system-ui, sans-serif;
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+
+  --color-navy: #152238;
+  --color-navy-deep: #0d1626;
+  --color-navy-soft: #1e2f4d;
+  --color-gold: #c8a24a;
+  --color-gold-light: #e0c079;
+  --color-cream: #f4f1ea;
+  --color-cream-deep: #e8e3d7;
+  --color-ink: #1a1a18;
+  --color-ink-muted: #6b6961;
+  --color-bone: #cfd6e2;
+}
+
+:root {
+  --color-navy: #152238;
+  --color-navy-deep: #0d1626;
+  --color-navy-soft: #1e2f4d;
+  --color-gold: #c8a24a;
+  --color-gold-light: #e0c079;
+  --color-cream: #f4f1ea;
+  --color-cream-deep: #e8e3d7;
+  --color-ink: #1a1a18;
+  --color-ink-muted: #6b6961;
+  --color-bone: #cfd6e2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.btn-gold {
+  background-color: var(--color-gold);
+  color: var(--color-navy-deep);
+  transition: transform 0.18s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.18s cubic-bezier(0.4, 0, 0.2, 1),
+    filter 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-gold:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow: 0 16px 34px -14px #c8a24ae6;
+}
+
+.btn-outline-gold {
+  border: 1px solid rgba(200, 162, 74, 0.45);
+  color: var(--color-cream);
+  transition: background-color 0.18s cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-outline-gold:hover {
+  border-color: var(--color-gold);
+  background-color: #c8a24a1f;
+}
